@@ -4,8 +4,8 @@ Um projeto simples para praticar o fluxo de Pull Requests no GitHub.
 
 ## O que tem aqui
 
-- `calculadora.py`: funcoes basicas de soma e media.
-- `test_calculadora.py`: testes das funcoes.
+- `calculadora.py`: funções básicas de soma e média.
+- `test_calculadora.py`: testes das funções.
 
 ## Como rodar os testes
 
